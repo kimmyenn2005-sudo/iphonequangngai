@@ -12,6 +12,10 @@
     {
       "name": "Like New",
       "id": "like_new"
+    },
+    {
+      "name": "Neww",
+      "id": "new"
     }
   ],
   "models": [
@@ -43,7 +47,8 @@
           "storage": "64GB",
           "price_95": "1.690.000đ",
           "price_99": "3.490.000đ",
-          "price_like_new": "4.490.000đ"
+          "price_like_new": "4.490.000đ",
+          "extra_prices": []
         },
         {
           "storage": "128GB",
