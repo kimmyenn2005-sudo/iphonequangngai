@@ -38,11 +38,11 @@
           "hex": "#dadbd9"
         },
         {
-          "name": "Glacier",
+          "name": "Xanh Băng thanh",
           "hex": "#c9d8e3"
         },
         {
-          "name": "Burgundy",
+          "name": "Đỏ Burgundy",
           "hex": "#6b2a35"
         }
       ],
@@ -50,16 +50,52 @@
       "highlight": "Chip A20 Pro, camera chính khẩu độ thay đổi, 3 camera 48MP, zoom optical-quality tới 8x, pin xem video tới 45 giờ",
       "rows": [
         {
-          "storage": "256GB"
+          "storage": "256GB",
+          "extra_prices": [
+            {
+              "type": "new",
+              "price": "-"
+            }
+          ],
+          "price_95": "-",
+          "price_99": "-",
+          "price_like_new": "-"
         },
         {
-          "storage": "512GB"
+          "storage": "512GB",
+          "extra_prices": [
+            {
+              "type": "new",
+              "price": "-"
+            }
+          ],
+          "price_95": "-",
+          "price_99": "-",
+          "price_like_new": "-"
         },
         {
-          "storage": "1TB"
+          "storage": "1TB",
+          "price_95": "-",
+          "price_99": "-",
+          "price_like_new": "-",
+          "extra_prices": [
+            {
+              "type": "new",
+              "price": "-"
+            }
+          ]
         },
         {
-          "storage": "2TB"
+          "storage": "2TB",
+          "price_95": "-",
+          "price_99": "-",
+          "price_like_new": "-",
+          "extra_prices": [
+            {
+              "type": "new",
+              "price": "-"
+            }
+          ]
         }
       ],
       "protection": "IP68 (sâu 6m trong 30 phút)",
