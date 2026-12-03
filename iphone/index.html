@@ -723,6 +723,23 @@ p,.hv-condition-guide li,.hv-detail-lead,.hv-section-desc,.hv-photo-note,.hv-ser
   .hv-branches{grid-template-columns:1fr}
   .hv-branch + .hv-branch{border-left:none;border-top:1px solid rgba(255,255,255,.35)}
 }
+
+/* ===== BẢNG GIÁ: NHIỀU LOẠI HÀNG ===== */
+.hv-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.hv-card-table{min-width:calc(78px + var(--hv-cols,3) * 92px)}
+.hv-card-table th:nth-child(n),.hv-card-table td:nth-child(n){width:auto}
+.hv-card-table th:first-child,.hv-card-table td:first-child{width:78px;position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 #e6dbb7}
+.hv-card-table thead th:first-child{background:#faf5e4}
+.hv-card-table thead th{text-transform:uppercase;word-break:break-word}
+.hv-scroll-hint{display:none;padding:6px 12px 0;font-size:11.5px;color:#9b7a1a;text-align:right;background:#fffdf8}
+.hv-has-scroll .hv-scroll-hint{display:block}
+.hv-price-intro .hv-admin-open{margin-top:14px;padding:10px 18px;border:1.5px solid #b88700;border-radius:999px;background:#fff;color:#765400;font-weight:700;font-size:14px;cursor:pointer}
+.hv-price-intro .hv-admin-open[hidden]{display:none}
+@media(max-width:620px){
+  .hv-card-table{min-width:calc(62px + var(--hv-cols,3) * 84px)}
+  .hv-card-table th:first-child,.hv-card-table td:first-child{width:62px}
+}
+
 </style><style id="hv-global-font-lock">html,body,body *,body *::before,body *::after{font-family:Arial,Helvetica,sans-serif!important}html,body{margin:0!important;padding:0!important;-webkit-text-size-adjust:100%}</style><meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/><meta content="iphone quảng ngãi, mua iphone quảng ngãi, iphone giá rẻ quảng ngãi, iphone chính hãng quảng ngãi, iphone cũ quảng ngãi, iphone like new quảng ngãi, iphone qua sử dụng quảng ngãi, mua iphone cũ giá rẻ quảng ngãi, iphone 99% quảng ngãi, iphone cũ trả góp quảng ngãi, iphone 12 cũ quảng ngãi, iphone 15 quảng ngãi, iphone 16 quảng ngãi, iphone 17 quảng ngãi, iphone 17 pro max giá bao nhiêu quảng ngãi, kiểm tra iphone cũ trước khi mua" name="keywords"/><meta content="iPhone Cũ Quảng Ngãi | Like New, 99% &amp; Bảng Giá - HV Mobile" property="og:title"/><meta content="Bảng giá iPhone Quảng Ngãi tại HV Mobile: iPhone cũ, Like New, 99%, nhiều dòng từ iPhone 12 đến iPhone 17. Hỗ trợ trả góp và thu cũ đổi mới." property="og:description"/><meta content="https://hvmobile.netlify.app/iphone/" property="og:url"/><meta content="website" property="og:type"/><meta content="summary" name="twitter:card"/><link href="https://hvmobile.netlify.app/iphone/" rel="canonical"/><link href="../hv-mobile-google-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="../hv-mobile-google-192.png" rel="shortcut icon" type="image/png"/>
 <link href="../hv-mobile-google-192.png" rel="apple-touch-icon"/>
@@ -1145,7 +1162,251 @@ p,.hv-condition-guide li,.hv-detail-lead,.hv-section-desc,.hv-photo-note,.hv-ser
 </div>
 <script>const hvPhones = [{"name": "iPhone X", "slug": "iphone-x", "search": "iphone x", "rows": [["64GB", "3.000.000đ", "4.800.000đ", "5.500.000đ"], ["128GB", "-", "-", "-"], ["256GB", "3.800.000đ", "5.500.000đ", "6.500.000đ"]]}, {"name": "iPhone XS", "slug": "iphone-xs", "search": "iphone xs", "rows": [["64GB", "3.500.000đ", "5.500.000đ", "6.000.000đ"], ["128GB", "-", "-", "-"], ["256GB", "4.400.000đ", "6.500.000đ", "6.800.000đ"], ["512GB", "5.600.000đ", "7.700.000đ", "8.000.000đ"]]}, {"name": "iPhone XR", "slug": "iphone-xr", "search": "iphone xr", "rows": [["64GB", "3.500.000đ", "4.800.000đ", "5.500.000đ"], ["128GB", "4.000.000đ", "5.500.000đ", "6.500.000đ"], ["256GB", "4.400.000đ", "6.300.000đ", "7.500.000đ"]]}, {"name": "iPhone XS Max", "slug": "iphone-xs-max", "search": "iphone xs max xsm", "rows": [["64GB", "4.500.000đ", "6.500.000đ", "7.000.000đ"], ["128GB", "-", "-", "-"], ["256GB", "5.500.000đ", "7.300.000đ", "7.800.000đ"], ["512GB", "6.700.000đ", "8.500.000đ", "9.000.000đ"]]}, {"name": "iPhone 11", "slug": "iphone-11", "search": "iphone 11", "rows": [["64GB", "4.900.000đ", "6.500.000đ", "7.300.000đ"], ["128GB", "5.500.000đ", "7.300.000đ", "7.900.000đ"], ["256GB", "6.000.000đ", "8.000.000đ", "8.500.000đ"]]}, {"name": "iPhone 11 Pro", "slug": "iphone-11-pro", "search": "iphone 11 pro", "rows": [["64GB", "5.000.000đ", "7.000.000đ", "7.900.000đ"], ["128GB", "-", "-", "-"], ["256GB", "6.300.000đ", "8.000.000đ", "8.700.000đ"], ["512GB", "7.500.000đ", "9.200.000đ", "9.900.000đ"]]}, {"name": "iPhone 11 Pro Max", "slug": "iphone-11-pro-max", "search": "iphone 11 pro max 11 prm", "rows": [["64GB", "6.300.000đ", "8.000.000đ", "8.500.000đ"], ["128GB", "-", "-", "-"], ["256GB", "7.100.000đ", "9.000.000đ", "9.500.000đ"], ["512GB", "8.300.000đ", "10.200.000đ", "10.700.000đ"]]}, {"name": "iPhone 12", "slug": "iphone-12", "search": "iphone 12", "rows": [["64GB", "5.700.000đ", "7.500.000đ", "8.000.000đ"], ["128GB", "6.300.000đ", "8.000.000đ", "8.500.000đ"], ["256GB", "7.300.000đ", "9.000.000đ", "9.500.000đ"]]}, {"name": "iPhone 12 Pro", "slug": "iphone-12-pro", "search": "iphone 12 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "7.300.000đ", "9.500.000đ", "10.000.000đ"], ["256GB", "8.100.000đ", "10.500.000đ", "11.000.000đ"], ["512GB", "9.300.000đ", "11.700.000đ", "12.200.000đ"]]}, {"name": "iPhone 12 Pro Max", "slug": "iphone-12-pro-max", "search": "iphone 12 pro max 12 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "9.000.000đ", "11.300.000đ", "12.000.000đ"], ["256GB", "10.000.000đ", "12.100.000đ", "13.000.000đ"], ["512GB", "11.200.000đ", "13.300.000đ", "14.200.000đ"]]}, {"name": "iPhone 13", "slug": "iphone-13", "search": "iphone 13", "rows": [["64GB", "-", "-", "-"], ["128GB", "7.400.000đ", "9.500.000đ", "10.000.000đ"], ["256GB", "8.200.000đ", "10.200.000đ", "11.000.000đ"], ["512GB", "9.400.000đ", "11.400.000đ", "12.200.000đ"]]}, {"name": "iPhone 13 Pro", "slug": "iphone-13-pro", "search": "iphone 13 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "8.000.000đ", "10.500.000đ", "11.500.000đ"], ["256GB", "9.500.000đ", "11.500.000đ", "13.000.000đ"], ["512GB", "10.700.000đ", "12.700.000đ", "14.200.000đ"], ["1TB", "11.900.000đ", "13.900.000đ", "15.400.000đ"]]}, {"name": "iPhone 13 Pro Max", "slug": "iphone-13-pro-max", "search": "iphone 13 pro max 13 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "9.500.000đ", "11.500.000đ", "12.000.000đ"], ["256GB", "10.500.000đ", "12.500.000đ", "13.500.000đ"], ["512GB", "11.700.000đ", "13.700.000đ", "14.700.000đ"], ["1TB", "12.900.000đ", "14.900.000đ", "15.900.000đ"]]}, {"name": "iPhone 14", "slug": "iphone-14", "search": "iphone 14", "rows": [["64GB", "-", "-", "-"], ["128GB", "8.100.000đ", "10.300.000đ", "11.300.000đ"], ["256GB", "8.900.000đ", "11.300.000đ", "12.900.000đ"], ["512GB", "10.100.000đ", "12.500.000đ", "14.100.000đ"]]}, {"name": "iPhone 14 Plus", "slug": "iphone-14-plus", "search": "iphone 14 plus", "rows": [["64GB", "-", "-", "-"], ["128GB", "9.500.000đ", "11.800.000đ", "12.500.000đ"], ["256GB", "10.500.000đ", "12.500.000đ", "13.500.000đ"], ["512GB", "11.700.000đ", "13.700.000đ", "14.700.000đ"]]}, {"name": "iPhone 14 Pro", "slug": "iphone-14-pro", "search": "iphone 14 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "11.800.000đ", "13.500.000đ", "14.500.000đ"], ["256GB", "12.800.000đ", "14.500.000đ", "15.500.000đ"], ["512GB", "14.000.000đ", "15.700.000đ", "16.700.000đ"], ["1TB", "15.200.000đ", "16.900.000đ", "17.900.000đ"]]}, {"name": "iPhone 14 Pro Max", "slug": "iphone-14-pro-max", "search": "iphone 14 pro max 14 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "13.000.000đ", "16.500.000đ", "17.300.000đ"], ["256GB", "14.500.000đ", "17.500.000đ", "18.900.000đ"], ["512GB", "15.700.000đ", "18.700.000đ", "20.400.000đ"], ["1TB", "16.900.000đ", "19.900.000đ", "21.300.000đ"]]}, {"name": "iPhone 15", "slug": "iphone-15", "search": "iphone 15", "rows": [["64GB", "-", "-", "-"], ["128GB", "11.000.000đ", "14.000.000đ", "14.700.000đ"], ["256GB", "12.800.000đ", "15.300.000đ", "15.700.000đ"], ["512GB", "14.000.000đ", "16.500.000đ", "16.900.000đ"]]}, {"name": "iPhone 15 Plus", "slug": "iphone-15-plus", "search": "iphone 15 plus", "rows": [["64GB", "-", "-", "-"], ["128GB", "12.000.000đ", "15.300.000đ", "15.900.000đ"], ["256GB", "13.700.000đ", "16.300.000đ", "17.500.000đ"], ["512GB", "14.900.000đ", "17.500.000đ", "18.700.000đ"]]}, {"name": "iPhone 15 Pro", "slug": "iphone-15-pro", "search": "iphone 15 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "15.000.000đ", "16.700.000đ", "17.500.000đ"], ["256GB", "16.000.000đ", "17.700.000đ", "18.700.000đ"], ["512GB", "17.200.000đ", "18.900.000đ", "19.900.000đ"], ["1TB", "18.400.000đ", "20.100.000đ", "21.100.000đ"]]}, {"name": "iPhone 15 Pro Max", "slug": "iphone-15-pro-max", "search": "iphone 15 pro max 15 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "18.000.000đ", "20.500.000đ", "22.000.000đ"], ["512GB", "19.200.000đ", "21.700.000đ", "23.200.000đ"], ["1TB", "20.400.000đ", "22.900.000đ", "24.400.000đ"]]}, {"name": "iPhone 16", "slug": "iphone-16", "search": "iphone 16", "rows": [["64GB", "-", "-", "-"], ["128GB", "14.300.000đ", "17.300.000đ", "17.900.000đ"], ["256GB", "15.500.000đ", "18.500.000đ", "18.900.000đ"], ["512GB", "16.700.000đ", "19.700.000đ", "20.100.000đ"]]}, {"name": "iPhone 16 Plus", "slug": "iphone-16-plus", "search": "iphone 16 plus", "rows": [["64GB", "-", "-", "-"], ["128GB", "17.000.000đ", "18.900.000đ", "19.900.000đ"], ["256GB", "18.000.000đ", "19.900.000đ", "20.900.000đ"], ["512GB", "19.200.000đ", "21.100.000đ", "22.100.000đ"]]}, {"name": "iPhone 16 Pro", "slug": "iphone-16-pro", "search": "iphone 16 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "18.500.000đ", "21.500.000đ", "22.000.000đ"], ["256GB", "20.500.000đ", "22.800.000đ", "23.500.000đ"], ["512GB", "21.700.000đ", "24.000.000đ", "24.700.000đ"], ["1TB", "22.900.000đ", "25.200.000đ", "25.900.000đ"]]}, {"name": "iPhone 16 Pro Max", "slug": "iphone-16-pro-max", "search": "iphone 16 pro max 16 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "23.500.000đ", "25.700.000đ", "26.500.000đ"], ["512GB", "24.700.000đ", "26.900.000đ", "27.780.000đ"], ["1TB", "25.900.000đ", "28.100.000đ", "28.900.000đ"]]}, {"name": "iPhone 17", "slug": "iphone-17", "search": "iphone 17", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "18.900.000đ", "21.800.000đ", "22.500.000đ"], ["512GB", "20.100.000đ", "23.100.000đ", "23.700.000đ"]]}, {"name": "iPhone 17 Air", "slug": "iphone-17-air", "search": "iphone 17 air", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "17.900.000đ", "19.300.000đ", "20.800.000đ"], ["512GB", "19.100.000đ", "20.500.000đ", "22.000.000đ"], ["1TB", "20.300.000đ", "21.700.000đ", "23.200.000đ"]]}, {"name": "iPhone 17 Pro", "slug": "iphone-17-pro", "search": "iphone 17 pro", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "28.000.000đ", "30.500.000đ", "31.500.000đ"], ["512GB", "29.200.000đ", "31.700.000đ", "32.700.000đ"], ["1TB", "30.400.000đ", "32.900.000đ", "33.900.000đ"]]}, {"name": "iPhone 17 Pro Max", "slug": "iphone-17-pro-max", "search": "iphone 17 pro max 17 prm", "rows": [["64GB", "-", "-", "-"], ["128GB", "-", "-", "-"], ["256GB", "29.500.000đ", "32.000.000đ", "33.500.000đ"], ["512GB", "33.000.000đ", "36.500.000đ", "38.900.000đ"], ["1TB", "41.300.000đ", "44.200.000đ", "45.500.000đ"], ["2TB", "55.500.000đ", "58.200.000đ", "60.200.000đ"]]}];
 const HV_SPECS = {"iPhone X": {"year": "2017", "display": "5.8 inch Super Retina HD OLED, 2436 × 1125, True Tone", "chip": "A11 Bionic", "camera": "Camera kép 12MP: góc rộng + tele 2x; chống rung quang học kép", "body": "Khung thép không gỉ, mặt lưng kính", "port": "Lightning • sạc không dây Qi", "protection": "IP67", "highlight": "Face ID thế hệ đầu, màn hình OLED toàn màn hình", "colors": [{"name": "Silver", "hex": "#e7e7e4"}, {"name": "Space Gray", "hex": "#4b4b4d"}]}, "iPhone XS": {"year": "2018", "display": "5.8 inch Super Retina HD OLED, 2436 × 1125", "chip": "A12 Bionic", "camera": "Camera kép 12MP góc rộng + tele 2x; Smart HDR", "body": "Khung thép không gỉ, mặt lưng kính", "port": "Lightning • sạc không dây Qi", "protection": "IP68 (tối đa 2 m / 30 phút)", "highlight": "Face ID, Dual SIM nano‑SIM + eSIM", "colors": [{"name": "Gold", "hex": "#d2b59b"}, {"name": "Silver", "hex": "#e8e7e2"}, {"name": "Space Gray", "hex": "#4b4b4d"}]}, "iPhone XR": {"year": "2018", "display": "6.1 inch Liquid Retina HD LCD, 1792 × 828", "chip": "A12 Bionic", "camera": "Camera đơn 12MP góc rộng, Portrait mode, Smart HDR", "body": "Khung nhôm, mặt lưng kính", "port": "Lightning • sạc không dây Qi", "protection": "IP67", "highlight": "Face ID, nhiều màu, pin tốt trong thế hệ 2018", "colors": [{"name": "Black", "hex": "#202124"}, {"name": "White", "hex": "#f3f3f0"}, {"name": "Blue", "hex": "#73a9c2"}, {"name": "Yellow", "hex": "#f2d35c"}, {"name": "Coral", "hex": "#ef7f6d"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}]}, "iPhone XS Max": {"year": "2018", "display": "6.5 inch Super Retina HD OLED, 2688 × 1242", "chip": "A12 Bionic", "camera": "Camera kép 12MP góc rộng + tele 2x; Smart HDR", "body": "Khung thép không gỉ, mặt lưng kính", "port": "Lightning • sạc không dây Qi", "protection": "IP68 (tối đa 2 m / 30 phút)", "highlight": "Màn hình lớn 6.5 inch, Face ID, Dual SIM", "colors": [{"name": "Gold", "hex": "#d2b59b"}, {"name": "Silver", "hex": "#e8e7e2"}, {"name": "Space Gray", "hex": "#4b4b4d"}]}, "iPhone 11": {"year": "2019", "display": "6.1 inch Liquid Retina HD LCD, 1792 × 828", "chip": "A13 Bionic", "camera": "Camera kép 12MP góc rộng + siêu rộng 120°, Night mode", "body": "Khung nhôm, mặt lưng kính", "port": "Lightning • sạc không dây Qi", "protection": "IP68 (tối đa 2 m / 30 phút)", "highlight": "Night mode, Ultra Wide, camera trước 12MP", "colors": [{"name": "Black", "hex": "#1e1f20"}, {"name": "Green", "hex": "#b7d7b8"}, {"name": "Yellow", "hex": "#f1d36c"}, {"name": "Purple", "hex": "#c9b8d9"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}, {"name": "White", "hex": "#efefec"}]}, "iPhone 11 Pro": {"year": "2019", "display": "5.8 inch Super Retina XDR OLED", "chip": "A13 Bionic", "camera": "3 camera 12MP: góc rộng + siêu rộng + tele 2x; Night mode", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • sạc không dây Qi", "protection": "IP68 (tối đa 4 m / 30 phút)", "highlight": "Màn hình XDR, hệ camera Pro 3 ống kính", "colors": [{"name": "Gold", "hex": "#c9ad8e"}, {"name": "Silver", "hex": "#e4e2dd"}, {"name": "Space Gray", "hex": "#4a4b4c"}, {"name": "Midnight Green", "hex": "#4f5b52"}]}, "iPhone 11 Pro Max": {"year": "2019", "display": "6.5 inch Super Retina XDR OLED", "chip": "A13 Bionic", "camera": "3 camera 12MP: góc rộng + siêu rộng + tele 2x; Night mode", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • sạc không dây Qi", "protection": "IP68 (tối đa 4 m / 30 phút)", "highlight": "Màn hình 6.5 inch, pin tốt, camera Pro 3 ống kính", "colors": [{"name": "Gold", "hex": "#c9ad8e"}, {"name": "Silver", "hex": "#e4e2dd"}, {"name": "Space Gray", "hex": "#4a4b4c"}, {"name": "Midnight Green", "hex": "#4f5b52"}]}, "iPhone 12": {"year": "2020", "display": "6.1 inch Super Retina XDR OLED, 2532 × 1170", "chip": "A14 Bionic", "camera": "Camera kép 12MP góc rộng + siêu rộng; Night mode cả Ultra Wide", "body": "Khung nhôm, Ceramic Shield mặt trước", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Thiết kế cạnh phẳng, OLED, 5G, MagSafe", "colors": [{"name": "Black", "hex": "#202224"}, {"name": "White", "hex": "#f1f1ee"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}, {"name": "Green", "hex": "#a8cbb1"}, {"name": "Blue", "hex": "#315a7d"}, {"name": "Purple", "hex": "#b7a6ce"}]}, "iPhone 12 Pro": {"year": "2020", "display": "6.1 inch Super Retina XDR OLED", "chip": "A14 Bionic", "camera": "3 camera 12MP + LiDAR; tele 2x, Apple ProRAW", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "LiDAR, ProRAW, khung thép cao cấp", "colors": [{"name": "Silver", "hex": "#dddcd8"}, {"name": "Graphite", "hex": "#55565a"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Pacific Blue", "hex": "#5b7180"}]}, "iPhone 12 Pro Max": {"year": "2020", "display": "6.7 inch Super Retina XDR OLED", "chip": "A14 Bionic", "camera": "3 camera 12MP + LiDAR; tele 2.5x, chống rung sensor‑shift", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Màn hình 6.7 inch, sensor‑shift OIS, tele 2.5x", "colors": [{"name": "Silver", "hex": "#dddcd8"}, {"name": "Graphite", "hex": "#55565a"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Pacific Blue", "hex": "#5b7180"}]}, "iPhone 13": {"year": "2021", "display": "6.1 inch Super Retina XDR OLED", "chip": "A15 Bionic", "camera": "Camera kép 12MP đặt chéo; sensor‑shift OIS; Cinematic mode", "body": "Khung nhôm, Ceramic Shield", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "A15 Bionic, camera chéo, Cinematic mode", "colors": [{"name": "Pink", "hex": "#e8c4c7"}, {"name": "Blue", "hex": "#6b8798"}, {"name": "Midnight", "hex": "#25282d"}, {"name": "Starlight", "hex": "#f0e7d8"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}, {"name": "Green", "hex": "#4d7563"}]}, "iPhone 13 Pro": {"year": "2021", "display": "6.1 inch Super Retina XDR OLED ProMotion 120Hz", "chip": "A15 Bionic (GPU 5 lõi)", "camera": "3 camera 12MP + LiDAR; tele 3x; macro; ProRAW/ProRes", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "ProMotion 120Hz, macro, tele 3x", "colors": [{"name": "Graphite", "hex": "#55565a"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Silver", "hex": "#e4e2dd"}, {"name": "Sierra Blue", "hex": "#8fa6b7"}, {"name": "Alpine Green", "hex": "#57695c"}]}, "iPhone 13 Pro Max": {"year": "2021", "display": "6.7 inch Super Retina XDR OLED ProMotion 120Hz", "chip": "A15 Bionic (GPU 5 lõi)", "camera": "3 camera 12MP + LiDAR; tele 3x; macro; ProRAW/ProRes", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe 15W • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Màn 6.7 inch 120Hz, pin tốt, camera Pro", "colors": [{"name": "Graphite", "hex": "#55565a"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Silver", "hex": "#e4e2dd"}, {"name": "Sierra Blue", "hex": "#8fa6b7"}, {"name": "Alpine Green", "hex": "#57695c"}]}, "iPhone 14": {"year": "2022", "display": "6.1 inch Super Retina XDR OLED", "chip": "A15 Bionic (GPU 5 lõi)", "camera": "Camera kép 12MP; Photonic Engine; Cinematic 4K; Action mode", "body": "Khung nhôm, Ceramic Shield", "port": "Lightning • MagSafe • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Crash Detection, Emergency SOS vệ tinh ở thị trường hỗ trợ", "colors": [{"name": "Midnight", "hex": "#25282d"}, {"name": "Purple", "hex": "#b7add1"}, {"name": "Starlight", "hex": "#f0e7d8"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}, {"name": "Blue", "hex": "#9fb9ca"}, {"name": "Yellow", "hex": "#f0d76a"}]}, "iPhone 14 Plus": {"year": "2022", "display": "6.7 inch Super Retina XDR OLED", "chip": "A15 Bionic (GPU 5 lõi)", "camera": "Camera kép 12MP; Photonic Engine; Cinematic 4K; Action mode", "body": "Khung nhôm, Ceramic Shield", "port": "Lightning • MagSafe • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Màn hình lớn 6.7 inch và thời lượng pin tốt", "colors": [{"name": "Midnight", "hex": "#25282d"}, {"name": "Purple", "hex": "#b7add1"}, {"name": "Starlight", "hex": "#f0e7d8"}, {"name": "(PRODUCT)RED", "hex": "#b51f2a"}, {"name": "Blue", "hex": "#9fb9ca"}, {"name": "Yellow", "hex": "#f0d76a"}]}, "iPhone 14 Pro": {"year": "2022", "display": "6.1 inch Super Retina XDR OLED, ProMotion 120Hz, Always‑On, Dynamic Island", "chip": "A16 Bionic", "camera": "48MP Main + 12MP Ultra Wide + 12MP tele 3x + LiDAR", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Dynamic Island, màn hình Always‑On, camera chính 48MP", "colors": [{"name": "Space Black", "hex": "#3a3a3c"}, {"name": "Silver", "hex": "#e5e4e0"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Deep Purple", "hex": "#5b5264"}]}, "iPhone 14 Pro Max": {"year": "2022", "display": "6.7 inch Super Retina XDR OLED, ProMotion 120Hz, Always‑On, Dynamic Island", "chip": "A16 Bionic", "camera": "48MP Main + 12MP Ultra Wide + 12MP tele 3x + LiDAR", "body": "Khung thép không gỉ, kính mờ", "port": "Lightning • MagSafe • 5G", "protection": "IP68 (tối đa 6 m / 30 phút)", "highlight": "Dynamic Island, màn 6.7 inch, camera chính 48MP", "colors": [{"name": "Space Black", "hex": "#3a3a3c"}, {"name": "Silver", "hex": "#e5e4e0"}, {"name": "Gold", "hex": "#c7a97d"}, {"name": "Deep Purple", "hex": "#5b5264"}]}, "iPhone 15": {"year": "2023", "display": "6.1 inch Super Retina XDR OLED, Dynamic Island", "chip": "A16 Bionic", "camera": "48MP Main + 12MP Ultra Wide; zoom quang học chất lượng 2x từ cảm biến chính", "body": "Khung nhôm, kính màu xuyên vật liệu", "port": "USB‑C (USB 2) • MagSafe • 5G", "protection": "IP68", "highlight": "USB‑C, Dynamic Island, camera chính 48MP", "colors": [{"name": "Black", "hex": "#3c4042"}, {"name": "Blue", "hex": "#c6d8e4"}, {"name": "Green", "hex": "#c4d7c1"}, {"name": "Yellow", "hex": "#e9e2a9"}, {"name": "Pink", "hex": "#e7bec4"}]}, "iPhone 15 Plus": {"year": "2023", "display": "6.7 inch Super Retina XDR OLED, Dynamic Island", "chip": "A16 Bionic", "camera": "48MP Main + 12MP Ultra Wide; zoom quang học chất lượng 2x", "body": "Khung nhôm, kính màu xuyên vật liệu", "port": "USB‑C (USB 2) • MagSafe • 5G", "protection": "IP68", "highlight": "Màn 6.7 inch, USB‑C, camera 48MP", "colors": [{"name": "Black", "hex": "#3c4042"}, {"name": "Blue", "hex": "#c6d8e4"}, {"name": "Green", "hex": "#c4d7c1"}, {"name": "Yellow", "hex": "#e9e2a9"}, {"name": "Pink", "hex": "#e7bec4"}]}, "iPhone 15 Pro": {"year": "2023", "display": "6.1 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On", "chip": "A17 Pro", "camera": "48MP Main + 12MP Ultra Wide + 12MP tele 3x + LiDAR", "body": "Khung titanium, kính mờ", "port": "USB‑C USB 3 • MagSafe • Action button", "protection": "IP68", "highlight": "A17 Pro, titanium, Action button, Apple Intelligence", "colors": [{"name": "Black Titanium", "hex": "#3e3d3b"}, {"name": "White Titanium", "hex": "#e3e0da"}, {"name": "Blue Titanium", "hex": "#4f6270"}, {"name": "Natural Titanium", "hex": "#8c877f"}]}, "iPhone 15 Pro Max": {"year": "2023", "display": "6.7 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On", "chip": "A17 Pro", "camera": "48MP Main + 12MP Ultra Wide + 12MP tele tetraprism 5x + LiDAR", "body": "Khung titanium, kính mờ", "port": "USB‑C USB 3 • MagSafe • Action button", "protection": "IP68", "highlight": "Tele 5x, titanium, A17 Pro, Apple Intelligence", "colors": [{"name": "Black Titanium", "hex": "#3e3d3b"}, {"name": "White Titanium", "hex": "#e3e0da"}, {"name": "Blue Titanium", "hex": "#4f6270"}, {"name": "Natural Titanium", "hex": "#8c877f"}]}, "iPhone 16": {"year": "2024", "display": "6.1 inch Super Retina XDR OLED, Dynamic Island", "chip": "A18", "camera": "48MP Fusion Main + 12MP Ultra Wide; macro; 2x optical‑quality", "body": "Khung nhôm, kính màu", "port": "USB‑C • MagSafe • Action button • Camera Control", "protection": "IP68", "highlight": "A18, Camera Control, Apple Intelligence", "colors": [{"name": "Black", "hex": "#2d2f31"}, {"name": "White", "hex": "#f1f1ee"}, {"name": "Pink", "hex": "#d77aa9"}, {"name": "Teal", "hex": "#5c8e8a"}, {"name": "Ultramarine", "hex": "#4769a8"}]}, "iPhone 16 Plus": {"year": "2024", "display": "6.7 inch Super Retina XDR OLED, Dynamic Island", "chip": "A18", "camera": "48MP Fusion Main + 12MP Ultra Wide; macro; 2x optical‑quality", "body": "Khung nhôm, kính màu", "port": "USB‑C • MagSafe • Action button • Camera Control", "protection": "IP68", "highlight": "Màn lớn 6.7 inch, A18, Camera Control, Apple Intelligence", "colors": [{"name": "Black", "hex": "#2d2f31"}, {"name": "White", "hex": "#f1f1ee"}, {"name": "Pink", "hex": "#d77aa9"}, {"name": "Teal", "hex": "#5c8e8a"}, {"name": "Ultramarine", "hex": "#4769a8"}]}, "iPhone 16 Pro": {"year": "2024", "display": "6.3 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On", "chip": "A18 Pro", "camera": "48MP Fusion Main + 48MP Ultra Wide + 12MP tele 5x + LiDAR", "body": "Khung titanium", "port": "USB‑C USB 3 • Action button • Camera Control • MagSafe", "protection": "IP68", "highlight": "A18 Pro, tele 5x, quay 4K Dolby Vision 120 fps", "colors": [{"name": "Black Titanium", "hex": "#3c3b39"}, {"name": "White Titanium", "hex": "#e6e3dd"}, {"name": "Natural Titanium", "hex": "#8c877f"}, {"name": "Desert Titanium", "hex": "#c6a487"}]}, "iPhone 16 Pro Max": {"year": "2024", "display": "6.9 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On", "chip": "A18 Pro", "camera": "48MP Fusion Main + 48MP Ultra Wide + 12MP tele 5x + LiDAR", "body": "Khung titanium", "port": "USB‑C USB 3 • Action button • Camera Control • MagSafe", "protection": "IP68", "highlight": "Màn 6.9 inch, A18 Pro, tele 5x, pin lớn", "colors": [{"name": "Black Titanium", "hex": "#3c3b39"}, {"name": "White Titanium", "hex": "#e6e3dd"}, {"name": "Natural Titanium", "hex": "#8c877f"}, {"name": "Desert Titanium", "hex": "#c6a487"}]}, "iPhone 17": {"year": "2025", "display": "6.3 inch Super Retina XDR OLED, ProMotion 120Hz, Always‑On, tối đa 3000 nit ngoài trời", "chip": "A19", "camera": "48MP Dual Fusion: Main 48MP + Ultra Wide 48MP; 2x optical‑quality; camera trước 18MP Center Stage", "body": "Khung nhôm, Ceramic Shield 2", "port": "USB‑C • MagSafe • Action button • Camera Control", "protection": "IP68", "highlight": "ProMotion 120Hz trên bản thường, A19, Apple Intelligence", "colors": [{"name": "Black", "hex": "#222426"}, {"name": "White", "hex": "#f0f0ed"}, {"name": "Mist Blue", "hex": "#a9c6d6"}, {"name": "Sage", "hex": "#9dae94"}, {"name": "Lavender", "hex": "#c1b2cf"}]}, "iPhone 17 Air": {"year": "2025", "display": "6.5 inch Super Retina XDR OLED, ProMotion 120Hz, Always‑On, tối đa 3000 nit ngoài trời", "chip": "A19 Pro (GPU 5 lõi)", "camera": "48MP Fusion Main; 2x optical‑quality; camera trước 18MP Center Stage", "body": "Thiết kế titanium mỏng 5.64 mm", "port": "USB‑C • MagSafe 20W • Camera Control", "protection": "IP68", "highlight": "Thiết kế siêu mỏng, nặng khoảng 165 g, Apple Intelligence", "colors": [{"name": "Space Black", "hex": "#27282a"}, {"name": "Cloud White", "hex": "#efefec"}, {"name": "Light Gold", "hex": "#ddcfad"}, {"name": "Sky Blue", "hex": "#aec9dc"}]}, "iPhone 17 Pro": {"year": "2025", "display": "6.3 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On, tối đa 3000 nit", "chip": "A19 Pro", "camera": "48MP Pro Fusion: Main + Ultra Wide + Tele 4x; hỗ trợ 8x optical‑quality; camera trước 18MP Center Stage", "body": "Nhôm nguyên khối, Ceramic Shield 2 trước và Ceramic Shield sau", "port": "USB‑C USB 3 • MagSafe 25W • Camera Control", "protection": "IP68", "highlight": "A19 Pro, 3 camera 48MP, zoom optical‑quality tới 8x", "colors": [{"name": "Silver", "hex": "#dadbd9"}, {"name": "Cosmic Orange", "hex": "#d77a3a"}, {"name": "Deep Blue", "hex": "#263b58"}]}, "iPhone 17 Pro Max": {"year": "2025", "display": "6.9 inch Super Retina XDR OLED ProMotion 120Hz, Always‑On, tối đa 3000 nit", "chip": "A19 Pro", "camera": "48MP Pro Fusion: Main + Ultra Wide + Tele 4x; hỗ trợ 8x optical‑quality; camera trước 18MP Center Stage", "body": "Nhôm nguyên khối, Ceramic Shield 2 trước và Ceramic Shield sau", "port": "USB‑C USB 3 • MagSafe 25W • Camera Control", "protection": "IP68", "highlight": "Màn 6.9 inch, A19 Pro, zoom optical‑quality tới 8x, pin lớn", "colors": [{"name": "Silver", "hex": "#dadbd9"}, {"name": "Cosmic Orange", "hex": "#d77a3a"}, {"name": "Deep Blue", "hex": "#263b58"}]}};const HV_IMAGES = {"iPhone X":["../assets/img-016.webp"],"iPhone XS":["../assets/img-017.webp"],"iPhone XR":["../assets/img-018.webp"],"iPhone XS Max":["../assets/img-019.webp"],"iPhone 11":["../assets/img-020.webp"],"iPhone 11 Pro":["../assets/img-021.webp"],"iPhone 11 Pro Max":["../assets/img-022.webp"],"iPhone 12":["../assets/img-023.webp"],"iPhone 12 Pro":["../assets/img-024.webp"],"iPhone 12 Pro Max":["../assets/img-025.webp"],"iPhone 13":["../assets/img-026.webp"],"iPhone 13 Pro":["../assets/img-027.webp"],"iPhone 13 Pro Max":["../assets/img-028.webp"],"iPhone 14":["../assets/img-029.webp"],"iPhone 14 Plus":["../assets/img-030.webp"],"iPhone 14 Pro":["../assets/img-031.webp"],"iPhone 14 Pro Max":["../assets/img-032.webp"],"iPhone 15":["../assets/img-033.webp"],"iPhone 15 Plus":["../assets/img-034.webp"],"iPhone 15 Pro":["../assets/img-035.webp"],"iPhone 15 Pro Max":["../assets/img-036.webp"],"iPhone 16":["../assets/img-037.webp"],"iPhone 16 Plus":["../assets/img-038.webp"],"iPhone 16 Pro":["../assets/img-039.webp"],"iPhone 16 Pro Max":["../assets/img-040.webp"],"iPhone 17":["../assets/img-041.webp"],"iPhone 17 Air":["../assets/img-042.webp"],"iPhone 17 Pro":["../assets/img-043.webp"],"iPhone 17 Pro Max":["../assets/img-044.webp"]};const HV_PHOTO_KEY = {"iPhone X": "iPhone X", "iPhone XS": "iPhone XS", "iPhone XR": "iPhone XR", "iPhone XS Max": "iPhone XS Max", "iPhone 11": "iPhone 11", "iPhone 11 Pro": "iPhone 11 Pro", "iPhone 11 Pro Max": "iPhone 11 Pro Max", "iPhone 12": "iPhone 12", "iPhone 12 Pro": "iPhone 12 Pro", "iPhone 12 Pro Max": "iPhone 12 Pro Max", "iPhone 13": "iPhone 13", "iPhone 13 Pro": "iPhone 13 Pro", "iPhone 13 Pro Max": "iPhone 13 Pro Max", "iPhone 14": "iPhone 14", "iPhone 14 Plus": "iPhone 14 Plus", "iPhone 14 Pro": "iPhone 14 Pro", "iPhone 14 Pro Max": "iPhone 14 Pro Max", "iPhone 15": "iPhone 15", "iPhone 15 Plus": "iPhone 15 Plus", "iPhone 15 Pro": "iPhone 15 Pro", "iPhone 15 Pro Max": "iPhone 15 Pro Max", "iPhone 16": "iPhone 16", "iPhone 16 Plus": "iPhone 16 Plus", "iPhone 16 Pro": "iPhone 16 Pro", "iPhone 16 Pro Max": "iPhone 16 Pro Max", "iPhone 17": "iPhone 17", "iPhone 17 Air": "iPhone 17 Air", "iPhone 17 Pro": "iPhone 17 Pro", "iPhone 17 Pro Max": "iPhone 17 Pro Max"};
-const HV_COLOR_NAMES = {"Black":"Đen","White":"Trắng","Blue":"Xanh Dương","Pink":"Hồng","Yellow":"Vàng","Green":"Xanh Lá","Purple":"Tím","Red":"Đỏ","Coral":"Cam San Hô","(PRODUCT)RED":"Đỏ PRODUCT(RED)","Product Red":"Đỏ PRODUCT(RED)","Silver":"Bạc","Space Gray":"Xám Không Gian","Gold":"Vàng","Rose Gold":"Vàng Hồng","Midnight Green":"Xanh Rêu","Pacific Blue":"Xanh Pacific","Graphite":"Xám Graphite","Sierra Blue":"Xanh Sierra","Alpine Green":"Xanh Alpine","Deep Purple":"Tím Đậm","Space Black":"Đen Space Black","Natural Titanium":"Titan Tự Nhiên","Blue Titanium":"Titan Xanh","White Titanium":"Titan Trắng","Black Titanium":"Titan Đen","Desert Titanium":"Titan Sa Mạc","Midnight":"Đen Midnight","Starlight":"Trắng Starlight","Teal":"Xanh Teal","Ultramarine":"Xanh Ultramarine","Titanium":"Titan","Sky Blue":"Xanh Trời","Lavender":"Tím Lavender","Mint":"Xanh Mint"};let hvCurrentPhone=null,hvCurrentStorage=null,hvCurrentCondition=2,hvCurrentColorIndex=0;function hvPriceHTML(v){return v==="-"?'<span class="hv-price-empty">-</span>':'<span class="hv-price-number">'+v+'</span>';}function hvVisibleRows(r){return r.filter(x=>!(x[1]==="-"&&x[2]==="-"&&x[3]==="-"));}function hvMinPrice(p){const a=[];hvVisibleRows(p.rows).forEach(r=>r.slice(1).forEach(v=>{if(v!=="-")a.push(Number(v.replace(/\D/g,"")));}));return a.length?Math.min(...a).toLocaleString("vi-VN")+"đ":"Liên hệ";}function renderHVPhones(list){const g=document.getElementById("hvPriceGrid"),n=document.getElementById("hvNoResult");if(!g)return;if(!list.length){g.innerHTML="";n.style.display="block";return;}n.style.display="none";g.innerHTML=list.map(phone=>{const rows=hvVisibleRows(phone.rows);return `<article class="hv-phone-card" onclick="openHVDetail('${phone.name.replace(/'/g,"\'")}')"><div class="hv-phone-title"><button class="hv-phone-title-link" type="button">${phone.name}</button><span class="hv-open-hint">Xem chi tiết</span></div><table class="hv-card-table"><thead><tr><th>DUNG<br>LƯỢNG</th><th>HÀNG 95%</th><th>HÀNG 99%</th><th>LIKE NEW</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="hv-storage">${r[0]}</td><td>${hvPriceHTML(r[1])}</td><td>${hvPriceHTML(r[2])}</td><td>${hvPriceHTML(r[3])}</td></tr>`).join("")}</tbody></table><div class="hv-card-footer"><span>Nhấn để chọn dung lượng</span><strong>Từ ${hvMinPrice(phone)}</strong></div></article>`;}).join("");}function formatColorName(name){const vi=HV_COLOR_NAMES[name]||name;return vi===name?name:`${vi} (${name})`;}function renderColorChoices(phone,spec){const colors=(spec.colors||[]).length?spec.colors:[{name:"Màu tiêu chuẩn",hex:"#d9d9d9"}];if(hvCurrentColorIndex>=colors.length)hvCurrentColorIndex=0;document.getElementById("hvSelectedColorName").textContent=formatColorName(colors[hvCurrentColorIndex].name);document.getElementById("hvColorOptions").innerHTML=colors.map((color,idx)=>`<button class="hv-swatch ${idx===hvCurrentColorIndex?"active":""}" type="button" aria-label="${formatColorName(color.name)}" style="--swatch-color:${color.hex}" onclick="chooseHVColor(${idx})"></button>`).join("");}function hvSpecFor(phone){const base=HV_SPECS[phone.name]||{};const managedColors=Array.isArray(phone.colors)&&phone.colors.length?phone.colors:base.colors;return {year:phone.year||base.year||"Đang cập nhật",display:phone.display||base.display||"Thông số đang cập nhật",chip:phone.chip||base.chip||"Đang cập nhật",camera:phone.camera||base.camera||"Đang cập nhật",body:phone.body||base.body||"Đang cập nhật",port:phone.port||base.port||"Đang cập nhật",protection:phone.protection||base.protection||"Đang cập nhật",highlight:phone.highlight||base.highlight||phone.note||"Liên hệ HV Mobile để được tư vấn",colors:Array.isArray(managedColors)?managedColors:[]};}function detailLead(phone,spec){const hasDetail=[phone.year,phone.display,phone.chip,phone.camera,HV_SPECS[phone.name]].some(Boolean);if(!hasDetail)return phone.note?`${phone.name}. ${phone.note}`:`${phone.name} hiện đã có trong bảng giá HV Mobile. Thông số chi tiết đang được cập nhật; vui lòng liên hệ HV Mobile để được tư vấn cấu hình, màu sắc và tình trạng máy thực tế.`;const year=spec.year&&spec.year!=="Đang cập nhật"?` ra mắt năm ${spec.year}`:"";const display=spec.display&&spec.display!=="Thông số đang cập nhật"?`, nổi bật với ${spec.display.toLowerCase()}`:"";const chip=spec.chip&&spec.chip!=="Đang cập nhật"?`, chip ${spec.chip}`:"";const camera=spec.camera&&spec.camera!=="Đang cập nhật"?` và ${spec.camera.toLowerCase()}`:"";return `${phone.name}${year}${display}${chip}${camera}. HV Mobile phân loại rõ 95%, 99% và Like New để khách dễ chọn theo nhu cầu và ngân sách.`;}function renderSpecGrid(spec){const items=[["Năm ra mắt",spec.year],["Màn hình",spec.display],["Chip xử lý",spec.chip],["Camera",spec.camera],["Chất liệu hoàn thiện",spec.body],["Cổng kết nối / sạc",spec.port],["Kháng nước / bụi",spec.protection],["Điểm nổi bật",spec.highlight]];document.getElementById("hvSpecGrid").innerHTML=items.map(i=>`<div class="hv-spec-item"><span>${i[0]}</span><b>${i[1]}</b></div>`).join("");}function getHVImages(phone){if(phone&&Array.isArray(phone.images)&&phone.images.length)return phone.images;if(phone&&phone.image)return [phone.image];const key=HV_PHOTO_KEY[phone.name]||phone.name,imgs=HV_IMAGES[key]||[];return imgs.length?imgs:["../hv-mobile-google-192.png"];}function renderGallery(phone){const imgs=getHVImages(phone),main=document.getElementById("hvDetailMainImg"),thumbs=document.getElementById("hvDetailThumbs");main.src=imgs[0]||"";main.alt=phone.name+" tại HV Mobile";thumbs.innerHTML=imgs.map((src,i)=>`<button class="hv-detail-thumb ${i===0?"active":""}" type="button" onclick="setHVPhoto(${i})"><img src="${src}" alt="${phone.name}"></button>`).join("");document.getElementById("hvDetailPhotoNote").textContent="Ảnh sản phẩm theo đúng từng dòng máy. Màu hiển thị bằng ô màu tham khảo; tồn kho thực tế tại HV Mobile có thể thay đổi theo thời điểm.";}function setHVPhoto(i){const imgs=getHVImages(hvCurrentPhone);if(!imgs[i])return;document.getElementById("hvDetailMainImg").src=imgs[i];document.querySelectorAll(".hv-detail-thumb").forEach((b,x)=>b.classList.toggle("active",x===i));}function renderStorageOptions(phone){const rows=hvVisibleRows(phone.rows),el=document.getElementById("hvStorageOptions");if(!hvCurrentStorage||!rows.some(r=>r[0]===hvCurrentStorage))hvCurrentStorage=rows[0]?.[0]||null;el.innerHTML=rows.map(r=>`<button class="hv-choice ${r[0]===hvCurrentStorage?"active":""}" type="button" onclick="chooseHVStorage('${r[0]}')">${r[0]}</button>`).join("");}function renderConditionOptions(phone){const labels={1:"Hàng 95%",2:"Hàng 99%",3:"Like New"},row=phone.rows.find(r=>r[0]===hvCurrentStorage);if(!row)return;if(row[hvCurrentCondition]==="-"){const idx=[2,3,1].find(i=>row[i]!=="-");if(idx)hvCurrentCondition=idx;}document.getElementById("hvConditionOptions").innerHTML=[1,2,3].map(i=>`<button class="hv-choice ${i===hvCurrentCondition?"active":""}" type="button" ${row[i]==="-"?"disabled":""} onclick="chooseHVCondition(${i})">${labels[i]}</button>`).join("");}function updateHVLivePrice(){const row=hvCurrentPhone?.rows.find(r=>r[0]===hvCurrentStorage),val=row?row[hvCurrentCondition]:"-",labels={1:"Hàng 95%",2:"Hàng 99%",3:"Like New"};document.getElementById("hvLivePrice").textContent=val==="-"?"Tạm hết":val;document.getElementById("hvLivePriceNote").textContent=`${hvCurrentStorage||""} • ${labels[hvCurrentCondition]}`;}function chooseHVStorage(s){hvCurrentStorage=s;renderStorageOptions(hvCurrentPhone);renderConditionOptions(hvCurrentPhone);updateHVLivePrice();}function chooseHVCondition(i){hvCurrentCondition=i;renderConditionOptions(hvCurrentPhone);updateHVLivePrice();}function chooseHVColor(i){hvCurrentColorIndex=i;renderColorChoices(hvCurrentPhone,hvSpecFor(hvCurrentPhone));}function openHVDetail(name){const phone=hvPhones.find(p=>p.name===name);if(!phone)return;const spec=hvSpecFor(phone);hvCurrentPhone=phone;hvCurrentStorage=hvVisibleRows(phone.rows)[0]?.[0]||null;hvCurrentCondition=2;hvCurrentColorIndex=0;document.getElementById("hvDetailName").textContent=phone.name;document.getElementById("hvDetailLead").textContent=detailLead(phone,spec);renderGallery(phone);renderColorChoices(phone,spec);renderStorageOptions(phone);renderConditionOptions(phone);updateHVLivePrice();renderSpecGrid(spec);const o=document.getElementById("hvPhoneDetail");o.classList.add("open");o.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";o.scrollTop=0;}function closeHVDetail(){const o=document.getElementById("hvPhoneDetail");o.classList.remove("open");o.setAttribute("aria-hidden","true");document.body.style.overflow="";}document.getElementById("hvDetailClose").addEventListener("click",closeHVDetail);document.getElementById("hvPhoneDetail").addEventListener("click",e=>{if(e.target.id==="hvPhoneDetail")closeHVDetail();});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeHVDetail();});renderHVPhones(hvPhones);const search=document.getElementById("hvPhoneSearch");if(search){search.addEventListener("input",function(){const k=this.value.trim().toLowerCase();renderHVPhones(!k?hvPhones:hvPhones.filter(p=>(p.name+" "+p.search).toLowerCase().includes(k)));});}</script>
+const HV_COLOR_NAMES = {"Black":"Đen","White":"Trắng","Blue":"Xanh Dương","Pink":"Hồng","Yellow":"Vàng","Green":"Xanh Lá","Purple":"Tím","Red":"Đỏ","Coral":"Cam San Hô","(PRODUCT)RED":"Đỏ PRODUCT(RED)","Product Red":"Đỏ PRODUCT(RED)","Silver":"Bạc","Space Gray":"Xám Không Gian","Gold":"Vàng","Rose Gold":"Vàng Hồng","Midnight Green":"Xanh Rêu","Pacific Blue":"Xanh Pacific","Graphite":"Xám Graphite","Sierra Blue":"Xanh Sierra","Alpine Green":"Xanh Alpine","Deep Purple":"Tím Đậm","Space Black":"Đen Space Black","Natural Titanium":"Titan Tự Nhiên","Blue Titanium":"Titan Xanh","White Titanium":"Titan Trắng","Black Titanium":"Titan Đen","Desert Titanium":"Titan Sa Mạc","Midnight":"Đen Midnight","Starlight":"Trắng Starlight","Teal":"Xanh Teal","Ultramarine":"Xanh Ultramarine","Titanium":"Titan","Sky Blue":"Xanh Trời","Lavender":"Tím Lavender","Mint":"Xanh Mint"};
+/* ==========================================================================
+   HV MOBILE – BẢNG GIÁ IPHONE (loại hàng lấy từ CMS)
+   Dữ liệu được scripts/build.mjs nhúng vào trang khi build.
+   - Mỗi loại hàng có một "id" cố định; tên chỉ là nhãn hiển thị.
+     => Đổi tên loại hàng không làm mất giá đã nhập.
+   - Giá lưu dạng số (VND). Ô trống = null, hiển thị "—".
+   ========================================================================== */
+
+const HV_DEFAULT_CONDITIONS = [
+  { id: "95", name: "Hàng 95%" },
+  { id: "99", name: "Hàng 99%" },
+  { id: "like_new", name: "Like New" }
+];
+
+/* ---------- TIỆN ÍCH ---------- */
+function hvEsc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+}
+function hvParsePrice(v) {
+  if (v == null) return null;
+  if (typeof v === "number") return isFinite(v) && v > 0 ? Math.round(v) : null;
+  const d = String(v).replace(/\D/g, "");
+  return d ? Number(d) : null;
+}
+function hvGroup(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+function hvFormatPrice(n) { return n == null ? "" : hvGroup(n) + "đ"; }
+function hvCleanName(s) { return String(s == null ? "" : s).normalize("NFC").trim(); }
+function hvNameKey(s) { return hvCleanName(s).replace(/\s+/g, " ").toLocaleLowerCase("vi"); }
+function hvToday() {
+  const d = new Date(), p = n => String(n).padStart(2, "0");
+  return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+}
+function hvFormatDate(v) { const p = String(v || "").slice(0, 10).split("-"); return p.length === 3 ? p.reverse().join("/") : v; }
+function hvClone(o) { return JSON.parse(JSON.stringify(o)); }
+
+/* ---------- ĐỌC DỮ LIỆU ----------
+   scripts/build.mjs nhúng từ content/prices/iphone.json:
+   - HV_CONDITIONS: [{id, name}] — các loại hàng theo thứ tự cột (quản lý ở CMS).
+   - hvPhones[].rows: [dung lượng, giá loại 1, giá loại 2, ...] theo đúng thứ tự HV_CONDITIONS.
+   Giá "-" hoặc trống hiển thị "—". */
+function hvCleanConditions(list) {
+  const out = [], ids = new Set(), keys = new Set();
+  (Array.isArray(list) ? list : []).forEach(c => {
+    if (!c) return;
+    const id = hvCleanName(c.id).toLowerCase(), name = hvCleanName(c.name);
+    if (!id || !name || ids.has(id) || keys.has(hvNameKey(name))) return;
+    ids.add(id); keys.add(hvNameKey(name)); out.push({ id, name });
+  });
+  return out;
+}
+function hvLoadData() {
+  const raw = typeof HV_CONDITIONS !== "undefined" && Array.isArray(HV_CONDITIONS) && HV_CONDITIONS.length ? HV_CONDITIONS : HV_DEFAULT_CONDITIONS;
+  const conds = hvCleanConditions(raw);
+  return {
+    updated: typeof HV_IPHONE_UPDATED !== "undefined" ? HV_IPHONE_UPDATED : "",
+    conditions: conds,
+    phones: hvPhones.map(p => ({
+      ...p,
+      rows: (p.rows || []).map(r => {
+        const byId = {};
+        raw.forEach((c, i) => { const id = hvCleanName(c && c.id).toLowerCase(); if (id && !(id in byId)) byId[id] = hvParsePrice(r[i + 1]); });
+        return { storage: hvCleanName(r[0]), prices: Object.fromEntries(conds.map(c => [c.id, byId[c.id] ?? null])) };
+      }).filter(r => r.storage)
+    }))
+  };
+}
+
+/* ---------- TRẠNG THÁI ---------- */
+let hvData = hvLoadData();
+let hvCurrentPhone = null, hvCurrentStorage = null, hvCurrentCondition = "99", hvCurrentColorIndex = 0;
+
+function hvConds() { return hvData.conditions; }
+function hvFindPhone(name) { return hvData.phones.find(p => p.name === name); }
+function hvVisibleRows(phone) { return phone.rows.filter(r => hvConds().some(c => r.prices[c.id] != null)); }
+function hvMinPrice(phone) {
+  const a = [];
+  hvVisibleRows(phone).forEach(r => hvConds().forEach(c => { if (r.prices[c.id] != null) a.push(r.prices[c.id]); }));
+  return a.length ? hvFormatPrice(Math.min(...a)) : "Liên hệ";
+}
+function hvPriceCell(n) { return n == null ? '<span class="hv-price-empty">—</span>' : '<span class="hv-price-number">' + hvFormatPrice(n) + "</span>"; }
+
+/* ---------- BẢNG GIÁ CÔNG KHAI ---------- */
+function renderHVPhones(list) {
+  const g = document.getElementById("hvPriceGrid"), n = document.getElementById("hvNoResult");
+  if (!g) return;
+  if (!list.length) { g.innerHTML = ""; n.style.display = "block"; return; }
+  n.style.display = "none";
+  const conds = hvConds();
+  const head = "<th>DUNG<br>LƯỢNG</th>" + conds.map(c => "<th>" + hvEsc(c.name) + "</th>").join("");
+  g.innerHTML = list.map(phone => {
+    const rows = hvVisibleRows(phone);
+    const stock = phone.in_stock === false
+      ? '<span class="hv-stock-label out">TẠM HẾT HÀNG</span>'
+      : '<span class="hv-stock-label">CÒN HÀNG</span>';
+    const body = rows.length
+      ? rows.map(r => '<tr><td class="hv-storage">' + hvEsc(r.storage) + "</td>" + conds.map(c => "<td>" + hvPriceCell(r.prices[c.id]) + "</td>").join("") + "</tr>").join("")
+      : '<tr><td colspan="' + (conds.length + 1) + '" class="hv-price-empty">Liên hệ để biết giá</td></tr>';
+    return '<article class="hv-phone-card' + (phone.in_stock === false ? " hv-out-stock" : "") + '" data-phone="' + hvEsc(phone.name) + '">' +
+      '<div class="hv-phone-title"><button class="hv-phone-title-link" type="button">' + hvEsc(phone.name) + '</button><span class="hv-open-hint">Xem chi tiết</span>' + stock + "</div>" +
+      '<div class="hv-table-scroll"><table class="hv-card-table" style="--hv-cols:' + conds.length + '"><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
+      '<div class="hv-scroll-hint">Vuốt ngang để xem thêm loại hàng →</div>' +
+      '<div class="hv-card-footer"><span>Nhấn để chọn dung lượng</span><strong>Từ ' + hvMinPrice(phone) + "</strong></div></article>";
+  }).join("");
+  hvUpdateScrollHints();
+}
+function hvUpdateScrollHints() {
+  document.querySelectorAll(".hv-phone-card").forEach(card => {
+    const sc = card.querySelector(".hv-table-scroll");
+    card.classList.toggle("hv-has-scroll", !!sc && sc.scrollWidth > sc.clientWidth + 2);
+  });
+}
+function hvRefreshGrid() {
+  const s = document.getElementById("hvPhoneSearch");
+  const k = s ? s.value.trim().toLowerCase() : "";
+  renderHVPhones(!k ? hvData.phones : hvData.phones.filter(p => (p.name + " " + p.search).toLowerCase().includes(k)));
+  const u = document.getElementById("hvIphoneUpdated");
+  if (u) u.textContent = "Cập nhật gần nhất: " + hvFormatDate(hvData.updated);
+}
+
+/* ---------- CHI TIẾT MÁY ---------- */
+function formatColorName(name) { const vi = HV_COLOR_NAMES[name] || name; return vi === name ? name : vi + " (" + name + ")"; }
+function hvSpecFor(phone) {
+  const base = HV_SPECS[phone.name] || {};
+  const colors = Array.isArray(phone.colors) && phone.colors.length ? phone.colors : (base.colors || []);
+  return {
+    year: phone.year || base.year || "Đang cập nhật", display: phone.display || base.display || "Thông số đang cập nhật", chip: phone.chip || base.chip || "Đang cập nhật",
+    camera: phone.camera || base.camera || "Đang cập nhật", body: phone.body || base.body || "Đang cập nhật", port: phone.port || base.port || "Đang cập nhật",
+    protection: phone.protection || base.protection || "Đang cập nhật", highlight: phone.highlight || base.highlight || phone.note || "Liên hệ HV Mobile để được tư vấn",
+    colors
+  };
+}
+function renderColorChoices(phone, spec) {
+  const colors = spec.colors.length ? spec.colors : [{ name: "Màu tiêu chuẩn", hex: "#d9d9d9" }];
+  if (hvCurrentColorIndex >= colors.length) hvCurrentColorIndex = 0;
+  document.getElementById("hvSelectedColorName").textContent = formatColorName(colors[hvCurrentColorIndex].name);
+  document.getElementById("hvColorOptions").innerHTML = colors.map((c, i) =>
+    '<button class="hv-swatch ' + (i === hvCurrentColorIndex ? "active" : "") + '" type="button" aria-label="' + hvEsc(formatColorName(c.name)) +
+    '" style="--swatch-color:' + hvEsc(c.hex || "#d9d9d9") + '" data-color="' + i + '"></button>').join("");
+}
+function detailLead(phone, spec) {
+  const names = hvConds().map(c => c.name);
+  const list = names.length > 1 ? names.slice(0, -1).join(", ") + " và " + names[names.length - 1] : names[0];
+  if (!HV_SPECS[phone.name] && !phone.display) {
+    return phone.name + " hiện đã có trong bảng giá HV Mobile. Vui lòng liên hệ HV Mobile để được tư vấn cấu hình, màu sắc và tình trạng máy thực tế." + (phone.note ? " " + phone.note : "");
+  }
+  return phone.name + " ra mắt năm " + spec.year + ", nổi bật với " + spec.display.toLowerCase() + ", chip " + spec.chip + " và " + spec.camera.toLowerCase() +
+    ". HV Mobile phân loại rõ " + list + " để khách dễ chọn theo nhu cầu và ngân sách." + (phone.note ? " " + phone.note : "");
+}
+function renderSpecGrid(spec) {
+  const items = [["Năm ra mắt", spec.year], ["Màn hình", spec.display], ["Chip xử lý", spec.chip], ["Camera", spec.camera],
+    ["Chất liệu hoàn thiện", spec.body], ["Cổng kết nối / sạc", spec.port], ["Kháng nước / bụi", spec.protection], ["Điểm nổi bật", spec.highlight]];
+  document.getElementById("hvSpecGrid").innerHTML = items.map(i => '<div class="hv-spec-item"><span>' + i[0] + "</span><b>" + hvEsc(i[1]) + "</b></div>").join("");
+}
+function getHVImages(phone) {
+  if (Array.isArray(phone.images) && phone.images.length) return phone.images;
+  if (phone.image) return [phone.image];
+  const imgs = HV_IMAGES[HV_PHOTO_KEY[phone.name] || phone.name] || [];
+  return imgs.length ? imgs : ["../hv-mobile-google-192.png"];
+}
+function renderGallery(phone) {
+  const imgs = getHVImages(phone), main = document.getElementById("hvDetailMainImg");
+  main.src = imgs[0] || ""; main.alt = phone.name + " tại HV Mobile";
+  document.getElementById("hvDetailThumbs").innerHTML = imgs.map((src, i) =>
+    '<button class="hv-detail-thumb ' + (i === 0 ? "active" : "") + '" type="button" data-photo="' + i + '"><img src="' + hvEsc(src) + '" alt="' + hvEsc(phone.name) + '"></button>').join("");
+  document.getElementById("hvDetailPhotoNote").textContent = "Ảnh sản phẩm theo đúng từng dòng máy. Màu hiển thị bằng ô màu tham khảo; tồn kho thực tế tại HV Mobile có thể thay đổi theo thời điểm.";
+}
+function setHVPhoto(i) {
+  const imgs = getHVImages(hvCurrentPhone); if (!imgs[i]) return;
+  document.getElementById("hvDetailMainImg").src = imgs[i];
+  document.querySelectorAll(".hv-detail-thumb").forEach((b, x) => b.classList.toggle("active", x === i));
+}
+function hvCurrentRow() { return hvCurrentPhone ? hvCurrentPhone.rows.find(r => r.storage === hvCurrentStorage) : null; }
+function renderStorageOptions(phone) {
+  const rows = hvVisibleRows(phone);
+  if (!rows.some(r => r.storage === hvCurrentStorage)) hvCurrentStorage = rows[0] ? rows[0].storage : null;
+  document.getElementById("hvStorageOptions").innerHTML = rows.map((r, i) =>
+    '<button class="hv-choice ' + (r.storage === hvCurrentStorage ? "active" : "") + '" type="button" data-storage="' + i + '">' + hvEsc(r.storage) + "</button>").join("");
+}
+function renderConditionOptions() {
+  const row = hvCurrentRow(), conds = hvConds(), box = document.getElementById("hvConditionOptions");
+  if (!row) { box.innerHTML = ""; return; }
+  const ok = id => conds.some(c => c.id === id) && row.prices[id] != null;
+  if (!ok(hvCurrentCondition)) {
+    const pick = (ok("99") && "99") || (conds.find(c => row.prices[c.id] != null) || conds[0]).id;
+    hvCurrentCondition = pick;
+  }
+  box.innerHTML = conds.map(c =>
+    '<button class="hv-choice ' + (c.id === hvCurrentCondition ? "active" : "") + '" type="button" data-cond="' + hvEsc(c.id) + '"' +
+    (row.prices[c.id] == null ? " disabled" : "") + ">" + hvEsc(c.name) + "</button>").join("");
+}
+function updateHVLivePrice() {
+  const row = hvCurrentRow(), val = row ? row.prices[hvCurrentCondition] : null;
+  const cond = hvConds().find(c => c.id === hvCurrentCondition);
+  const live = document.getElementById("hvLivePrice");
+  live.textContent = hvCurrentPhone && hvCurrentPhone.in_stock === false ? "Tạm hết hàng" : (val == null ? "Tạm hết" : hvFormatPrice(val));
+  document.getElementById("hvLivePriceNote").textContent = (hvCurrentStorage || "") + " • " + (cond ? cond.name : "");
+}
+function chooseHVStorage(s) { hvCurrentStorage = s; renderStorageOptions(hvCurrentPhone); renderConditionOptions(); updateHVLivePrice(); }
+function chooseHVCondition(id) { hvCurrentCondition = id; renderConditionOptions(); updateHVLivePrice(); }
+function chooseHVColor(i) { hvCurrentColorIndex = i; renderColorChoices(hvCurrentPhone, hvSpecFor(hvCurrentPhone)); }
+function openHVDetail(name) {
+  const phone = hvFindPhone(name); if (!phone) return;
+  const spec = hvSpecFor(phone);
+  hvCurrentPhone = phone;
+  hvCurrentStorage = hvVisibleRows(phone)[0] ? hvVisibleRows(phone)[0].storage : null;
+  hvCurrentCondition = "99"; hvCurrentColorIndex = 0;
+  document.getElementById("hvDetailName").textContent = phone.name;
+  document.getElementById("hvDetailLead").textContent = detailLead(phone, spec);
+  renderGallery(phone); renderColorChoices(phone, spec); renderStorageOptions(phone); renderConditionOptions(); updateHVLivePrice(); renderSpecGrid(spec);
+  const o = document.getElementById("hvPhoneDetail");
+  o.classList.add("open"); o.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; o.scrollTop = 0;
+}
+function closeHVDetail() {
+  const o = document.getElementById("hvPhoneDetail");
+  o.classList.remove("open"); o.setAttribute("aria-hidden", "true"); document.body.style.overflow = "";
+}
+
+/* ---------- GẮN SỰ KIỆN ---------- */
+(function hvInit() {
+  const $ = id => document.getElementById(id);
+
+  // Bảng giá công khai
+  $("hvPriceGrid").addEventListener("click", e => {
+    const card = e.target.closest(".hv-phone-card");
+    if (card) openHVDetail(card.getAttribute("data-phone"));
+  });
+  const search = $("hvPhoneSearch");
+  if (search) search.addEventListener("input", hvRefreshGrid);
+  window.addEventListener("resize", hvUpdateScrollHints);
+
+  // Chi tiết
+  $("hvDetailClose").addEventListener("click", closeHVDetail);
+  $("hvPhoneDetail").addEventListener("click", e => {
+    if (e.target.id === "hvPhoneDetail") return closeHVDetail();
+    const s = e.target.closest("[data-storage]"); if (s) return chooseHVStorage(hvVisibleRows(hvCurrentPhone)[+s.dataset.storage].storage);
+    const c = e.target.closest("[data-cond]"); if (c && !c.disabled) return chooseHVCondition(c.dataset.cond);
+    const col = e.target.closest("[data-color]"); if (col) return chooseHVColor(+col.dataset.color);
+    const ph = e.target.closest("[data-photo]"); if (ph) return setHVPhoto(+ph.dataset.photo);
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeHVDetail(); });
+
+  hvRefreshGrid();
+})();
+</script>
 <footer class="site-footer" id="footer-contact">
 <div class="footer-inner">
 <div class="foot-grid">
