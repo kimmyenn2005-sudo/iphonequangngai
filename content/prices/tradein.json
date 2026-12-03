@@ -226,15 +226,15 @@
         },
         {
           "storage": "128GB",
-          "price": "8.490.000đ"
+          "price": "7.990.000đ"
         },
         {
           "storage": "256GB",
-          "price": "9.490.000đ"
+          "price": "8.990.000đ"
         },
         {
           "storage": "512GB",
-          "price": "10.490.000đ"
+          "price": "9.990.000đ"
         }
       ]
     },
@@ -512,56 +512,6 @@
         {
           "storage": "512GB",
           "price": "15.990.000đ"
-        }
-      ]
-    },
-    {
-      "name": "iPhone 16 Plus",
-      "search": "iphone 16 plus",
-      "visible": true,
-      "rows": [
-        {
-          "storage": "64GB",
-          "price": "-"
-        },
-        {
-          "storage": "128GB",
-          "price": "15.990.000đ"
-        },
-        {
-          "storage": "256GB",
-          "price": "16.990.000đ"
-        },
-        {
-          "storage": "512GB",
-          "price": "17.490.000đ"
-        }
-      ]
-    },
-    {
-      "name": "iPhone 16 Pro",
-      "search": "iphone 16 pro",
-      "visible": true,
-      "rows": [
-        {
-          "storage": "64GB",
-          "price": "-"
-        },
-        {
-          "storage": "128GB",
-          "price": "16.490.000đ"
-        },
-        {
-          "storage": "256GB",
-          "price": "16.990.000đ"
-        },
-        {
-          "storage": "512GB",
-          "price": "17.490.000đ"
-        },
-        {
-          "storage": "1TB",
-          "price": "18.490.000đ"
         }
       ]
     },
