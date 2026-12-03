@@ -34,6 +34,27 @@ collections:
         format: "json"
         fields:
           - { label: "Ngày cập nhật", name: "updated_at", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+          - label: "Loại hàng (các cột giá)"
+            name: "conditions"
+            widget: "list"
+            label_singular: "loại hàng"
+            summary: "{{fields.name}}  —  mã: {{fields.id}}"
+            collapsed: true
+            allow_add: true
+            allow_remove: true
+            allow_reorder: true
+            hint: "Mỗi loại hàng là một cột trên bảng giá; kéo thả để đổi thứ tự cột. Đổi TÊN thoải mái, giá đã nhập vẫn giữ. KHÔNG đổi MÃ sau khi đã nhập giá. Thêm loại mới xong bấm Lưu/Công bố một lần thì loại đó mới hiện trong ô chọn khi nhập giá."
+            default:
+              - { name: "Hàng 95%", id: "95" }
+              - { name: "Hàng 99%", id: "99" }
+              - { name: "Like New", id: "like_new" }
+            fields:
+              - { label: "Tên loại hàng (hiện trên cột)", name: "name", widget: "string", hint: "Ví dụ: Hàng NEW, Hàng 98. Không trùng tên loại khác (kể cả khác chữ hoa/thường)." }
+              - label: "Mã loại hàng (cố định)"
+                name: "id"
+                widget: "string"
+                pattern: ['^[a-z0-9_-]+$', "Chỉ dùng chữ thường không dấu, số, gạch nối hoặc gạch dưới. Ví dụ: new, hang-98"]
+                hint: "Đặt 1 lần rồi giữ nguyên. Ba mã có sẵn 95, 99, like_new ứng với 3 ô giá Hàng 95%, Hàng 99%, Like New ở từng dòng máy. Loại mới tự đặt mã, ví dụ: new"
           - label: "Các dòng iPhone"
             name: "models"
             widget: "list"
@@ -82,9 +103,26 @@ collections:
                 summary: "{{fields.storage}} — 99%: {{fields.price_99}}"
                 fields:
                   - { label: "Dung lượng", name: "storage", widget: "string" }
-                  - { label: "Giá hàng 95%", name: "price_95", widget: "string", hint: "Ví dụ 10.500.000đ; nhập - nếu chưa có giá." }
-                  - { label: "Giá hàng 99%", name: "price_99", widget: "string" }
-                  - { label: "Giá Like New", name: "price_like_new", widget: "string" }
+                  - { label: "Giá hàng 95% (mã 95)", name: "price_95", widget: "string", hint: "Ví dụ 10.500.000đ; nhập - nếu chưa có giá." }
+                  - { label: "Giá hàng 99% (mã 99)", name: "price_99", widget: "string" }
+                  - { label: "Giá Like New (mã like_new)", name: "price_like_new", widget: "string" }
+                  - label: "Giá các loại hàng khác"
+                    name: "extra_prices"
+                    widget: "list"
+                    required: false
+                    label_singular: "giá loại hàng"
+                    summary: "{{fields.type}}: {{fields.price}}"
+                    hint: "Ví dụ Hàng NEW. Chọn loại hàng rồi nhập giá. Loại nào không nhập sẽ hiện dấu — trên website."
+                    fields:
+                      - label: "Loại hàng"
+                        name: "type"
+                        widget: "relation"
+                        collection: "bang-gia"
+                        file: "gia-iphone"
+                        value_field: "conditions.*.id"
+                        search_fields: ["conditions.*.name"]
+                        display_fields: ["conditions.*.name"]
+                      - { label: "Giá", name: "price", widget: "string", hint: "Ví dụ 27.990.000đ" }
 
       - label: "Giá thu cũ"
         name: "gia-thu-cu"
