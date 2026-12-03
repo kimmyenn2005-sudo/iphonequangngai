@@ -1,5 +1,19 @@
 {
   "updated_at": "2026-12-02",
+  "conditions": [
+    {
+      "name": "Hàng 95%",
+      "id": "95"
+    },
+    {
+      "name": "Hàng 99%",
+      "id": "99"
+    },
+    {
+      "name": "Like New",
+      "id": "like_new"
+    }
+  ],
   "models": [
     {
       "port": "Lightning • sạc không dây Qi",
