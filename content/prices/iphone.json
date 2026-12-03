@@ -78,9 +78,9 @@
       "rows": [
         {
           "storage": "64GB",
-          "price_95": "3.500.000đ",
-          "price_99": "5.500.000đ",
-          "price_like_new": "6.000.000đ"
+          "price_95": "1990000",
+          "price_99": "3990000",
+          "price_like_new": "4990000"
         },
         {
           "storage": "128GB",
@@ -90,9 +90,9 @@
         },
         {
           "storage": "256GB",
-          "price_95": "4.400.000đ",
-          "price_99": "6.500.000đ",
-          "price_like_new": "6.800.000đ"
+          "price_95": "2490000",
+          "price_99": "4990000",
+          "price_like_new": "5990000"
         },
         {
           "storage": "512GB",
@@ -147,21 +147,21 @@
       "rows": [
         {
           "storage": "64GB",
-          "price_95": "3.500.000đ",
-          "price_99": "4.800.000đ",
-          "price_like_new": "5.500.000đ"
+          "price_95": "1990000",
+          "price_99": "3990000",
+          "price_like_new": "4990000"
         },
         {
           "storage": "128GB",
-          "price_95": "4.000.000đ",
-          "price_99": "5.500.000đ",
-          "price_like_new": "6.500.000đ"
+          "price_95": "2490000",
+          "price_99": "4490000",
+          "price_like_new": "4990000"
         },
         {
           "storage": "256GB",
-          "price_95": "4.400.000đ",
-          "price_99": "6.300.000đ",
-          "price_like_new": "7.500.000đ"
+          "price_95": "2990000",
+          "price_99": "4990000",
+          "price_like_new": "5990000"
         }
       ],
       "protection": "IP67",
@@ -198,9 +198,9 @@
       "rows": [
         {
           "storage": "64GB",
-          "price_95": "4.500.000đ",
-          "price_99": "6.500.000đ",
-          "price_like_new": "7.000.000đ"
+          "price_95": "2490000",
+          "price_99": "5490000",
+          "price_like_new": "6490000"
         },
         {
           "storage": "128GB",
@@ -210,15 +210,15 @@
         },
         {
           "storage": "256GB",
-          "price_95": "5.500.000đ",
-          "price_99": "7.300.000đ",
-          "price_like_new": "7.800.000đ"
+          "price_95": "3490000",
+          "price_99": "6490000",
+          "price_like_new": "7490000"
         },
         {
           "storage": "512GB",
-          "price_95": "6.700.000đ",
-          "price_99": "8.500.000đ",
-          "price_like_new": "9.000.000đ"
+          "price_95": "-",
+          "price_99": "-",
+          "price_like_new": "-"
         }
       ],
       "protection": "IP68 (tối đa 2 m / 30 phút)",
@@ -267,21 +267,21 @@
       "rows": [
         {
           "storage": "64GB",
-          "price_95": "4.900.000đ",
-          "price_99": "6.500.000đ",
-          "price_like_new": "7.300.000đ"
+          "price_95": "2990000",
+          "price_99": "5490000",
+          "price_like_new": "6990000"
         },
         {
           "storage": "128GB",
-          "price_95": "5.500.000đ",
-          "price_99": "7.300.000đ",
-          "price_like_new": "7.900.000đ"
+          "price_95": "3990000",
+          "price_99": "6490000",
+          "price_like_new": "7990000"
         },
         {
           "storage": "256GB",
-          "price_95": "6.000.000đ",
-          "price_99": "8.000.000đ",
-          "price_like_new": "8.500.000đ"
+          "price_95": "4990000",
+          "price_99": "7490000",
+          "price_like_new": "8900000"
         }
       ],
       "protection": "IP68 (tối đa 2 m / 30 phút)",
