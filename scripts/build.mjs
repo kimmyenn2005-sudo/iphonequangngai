@@ -78,6 +78,45 @@ async function rewriteOutput(relativePath, update) {
 }
 
 const iphonePrices = await readJson("content/prices/iphone.json");
+
+/*
+ * LOẠI HÀNG (cột giá) — quản lý ở CMS, mục "Loại hàng (các cột giá)".
+ * Giá gắn với MÃ loại hàng, không gắn với tên, nên đổi tên không mất giá.
+ * Mã 95 / 99 / like_new lấy giá ở 3 ô có sẵn của từng dung lượng;
+ * mã khác lấy ở danh sách "Giá các loại hàng khác" (extra_prices).
+ */
+const IPHONE_DEFAULT_CONDITIONS = [
+  { id: "95", name: "Hàng 95%" },
+  { id: "99", name: "Hàng 99%" },
+  { id: "like_new", name: "Like New" }
+];
+const IPHONE_BUILTIN_PRICE_FIELD = { "95": "price_95", "99": "price_99", "like_new": "price_like_new" };
+const cleanText = value => String(value ?? "").normalize("NFC").trim();
+const nameKey = value => cleanText(value).replace(/\s+/g, " ").toLocaleLowerCase("vi");
+
+function cleanIphoneConditions(list) {
+  const result = [], seenIds = new Set(), seenNames = new Map();
+  for (const item of Array.isArray(list) ? list : []) {
+    const id = cleanText(item?.id).toLowerCase();
+    const name = cleanText(item?.name);
+    if (!id || !name) { console.warn(`Bỏ qua loại hàng thiếu tên hoặc mã: ${JSON.stringify(item)}`); continue; }
+    if (seenIds.has(id)) { console.warn(`Bỏ qua loại hàng trùng mã "${id}".`); continue; }
+    if (seenNames.has(nameKey(name))) { console.warn(`Bỏ qua loại hàng "${name}" vì trùng tên với "${seenNames.get(nameKey(name))}".`); continue; }
+    seenIds.add(id); seenNames.set(nameKey(name), name);
+    result.push({ id, name });
+  }
+  return result.length ? result : IPHONE_DEFAULT_CONDITIONS;
+}
+
+function iphonePriceFor(row, conditionId) {
+  const builtin = IPHONE_BUILTIN_PRICE_FIELD[conditionId];
+  const extra = (Array.isArray(row.extra_prices) ? row.extra_prices : [])
+    .find(item => cleanText(item?.type).toLowerCase() === conditionId);
+  const value = cleanText(builtin ? row[builtin] : extra ? extra.price : "");
+  return value || "-";
+}
+
+const iphoneConditions = cleanIphoneConditions(iphonePrices.conditions);
 const managedIphones = iphonePrices.models
   .filter(phone => phone && phone.visible !== false && String(phone.name || "").trim())
   .map(phone => ({
@@ -97,18 +136,17 @@ const managedIphones = iphonePrices.models
     protection: String(phone.protection || "").trim(),
     highlight: String(phone.highlight || "").trim(),
     colors: Array.isArray(phone.colors) ? phone.colors : [],
-    rows: (Array.isArray(phone.rows) ? phone.rows : []).map(row => [
-      String(row.storage || "").trim(),
-      String(row.price_95 || "-").trim() || "-",
-      String(row.price_99 || "-").trim() || "-",
-      String(row.price_like_new || "-").trim() || "-"
+    // Mỗi dòng: [dung lượng, giá loại 1, giá loại 2, ...] theo đúng thứ tự HV_CONDITIONS.
+    rows: (Array.isArray(phone.rows) ? phone.rows : []).filter(row => row && typeof row === "object").map(row => [
+      cleanText(row.storage),
+      ...iphoneConditions.map(condition => iphonePriceFor(row, condition.id))
     ]).filter(row => row[0])
   }));
 await rewriteOutput("iphone/index.html", source => {
   let html = replaceRequired(
     source,
     /const hvPhones = \[[\s\S]*?\];\s*\nconst HV_SPECS/,
-    `const hvPhones = ${JSON.stringify(managedIphones)};\nconst HV_IPHONE_UPDATED = ${JSON.stringify(iphonePrices.updated_at || "")};\nconst HV_SPECS`,
+    `const hvPhones = ${JSON.stringify(managedIphones).replaceAll("<", "\\u003c")};\nconst HV_IPHONE_UPDATED = ${JSON.stringify(iphonePrices.updated_at || "")};\nconst HV_CONDITIONS = ${JSON.stringify(iphoneConditions).replaceAll("<", "\\u003c")};\nconst HV_SPECS`,
     "bảng giá iPhone"
   );
   html = html.replace(
@@ -116,33 +154,7 @@ await rewriteOutput("iphone/index.html", source => {
     "</script>"
   );
   html = html.replace('Cập nhật gần nhất: --/--/----', `Cập nhật gần nhất: ${formattedUpdatedDate(iphonePrices.updated_at)}`);
-  html = html.replace(
-    /renderHVPhones\(hvPhones\);const search=/,
-    `(() => {
-      const formatDate = value => { const p=String(value||'').slice(0,10).split('-'); return p.length===3 ? p.reverse().join('/') : value; };
-      const updated=document.getElementById('hvIphoneUpdated'); if(updated) updated.textContent='Cập nhật gần nhất: '+formatDate(HV_IPHONE_UPDATED);
-      const originalRender=renderHVPhones;
-      renderHVPhones=function(list){
-        originalRender(list);
-        document.querySelectorAll('.hv-phone-card').forEach((card,index)=>{
-          const phone=list[index]; if(!phone)return;
-          if(phone.in_stock===false){card.classList.add('hv-out-stock'); const title=card.querySelector('.hv-phone-title'); if(title) title.insertAdjacentHTML('beforeend','<span class="hv-stock-label out">TẠM HẾT HÀNG</span>');}
-          else { const title=card.querySelector('.hv-phone-title'); if(title) title.insertAdjacentHTML('beforeend','<span class="hv-stock-label">CÒN HÀNG</span>'); }
-        });
-      };
-      const originalOpen=openHVDetail;
-      openHVDetail=function(name){
-        originalOpen(name);
-        const phone=hvPhones.find(p=>p.name===name); if(!phone)return;
-        const lead=document.getElementById('hvDetailLead');
-        if(lead && phone.note && !lead.textContent.includes(phone.note)) lead.textContent += ' '+phone.note;
-        const spec=HV_SPECS[name];
-        if(spec && Array.isArray(phone.colors) && phone.colors.length) renderColorChoices(phone,{...spec,colors:phone.colors.map(c=>({name:c.name,hex:c.hex||'#d9d9d9'}))});
-        const live=document.getElementById('hvLivePrice'); if(live && phone.in_stock===false) live.textContent='Tạm hết hàng';
-      };
-    })();
-    renderHVPhones(hvPhones);const search=`
-  );
+  // Nhãn CÒN HÀNG / TẠM HẾT HÀNG, ghi chú, màu và ngày cập nhật do script trong iphone/index.html tự xử lý.
   return html;
 });
 

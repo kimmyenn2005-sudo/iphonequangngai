@@ -61,6 +61,21 @@ for (const field of ["image", "images", "year", "display", "chip", "camera", "bo
 }
 if (!/name: "models"[\s\S]*?allow_add: true/.test(adminConfig)) throw new Error("CMS iPhone chưa bật quyền thêm sản phẩm mới.");
 if (!adminConfig.includes('label_singular: "Sản phẩm iPhone mới"')) throw new Error("CMS iPhone thiếu nhãn nút thêm sản phẩm.");
+// Loại hàng (cột giá) tự thêm được: CMS phải có danh sách loại hàng + ô giá loại khác.
+for (const field of ["conditions", "extra_prices"]) {
+  if (!adminConfig.includes(`name: "${field}"`)) throw new Error(`CMS iPhone thiếu trường loại hàng: ${field}`);
+}
+if (!/value_field: "conditions\.\*\.id"/.test(adminConfig)) throw new Error("Ô chọn loại hàng chưa liên kết với danh sách loại hàng.");
+const iphoneHtml = await readFile(join(out, "iphone/index.html"), "utf8");
+const conditionsMatch = iphoneHtml.match(/const HV_CONDITIONS = (\[[\s\S]*?\]);\n/);
+if (!conditionsMatch) throw new Error("Trang iPhone chưa nhúng danh sách loại hàng (HV_CONDITIONS).");
+const builtConditions = JSON.parse(conditionsMatch[1]);
+const phonesMatch = iphoneHtml.match(/const hvPhones = (\[[\s\S]*?\]);\nconst HV_IPHONE_UPDATED/);
+for (const phone of JSON.parse(phonesMatch[1])) {
+  for (const row of phone.rows) {
+    if (row.length !== builtConditions.length + 1) throw new Error(`${phone.name} ${row[0]}: số cột giá không khớp số loại hàng.`);
+  }
+}
 const adminHtml = await readFile(join(out, "admin/index.html"), "utf8");
 if (!adminHtml.includes("hvCmsNavFixed")) throw new Error("CMS chưa có bản sửa thanh Nội dung / Tập tin che form.");
 
