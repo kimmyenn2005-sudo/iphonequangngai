@@ -44,3 +44,44 @@ LUU Y
     - Neu khong upload anh, may moi tam dung logo HV Mobile lam anh dai dien.
       Chi can them anh vao muc "Thu vien anh san pham" la hien dung anh may.
     - Giao dien, bo cuc va cac may co san KHONG bi thay doi.
+
+==========================================================
+THEM / DOI TEN / SAP XEP LOAI HANG (COT GIA)
+==========================================================
+
+Vi du them cot "Hang NEW" ben canh Hang 95%, Hang 99%, Like New.
+
+B1. THEM LOAI HANG
+    Vao "Bang gia iPhone" -> muc "Loai hang (cac cot gia)"
+    -> bam "Add loai hang".
+      - Ten loai hang : Hang NEW        (hien tren dau cot)
+      - Ma loai hang  : new             (chu thuong khong dau, so, - hoac _)
+    Bam "Publish" MOT LAN de luu loai hang moi.
+    (Phai luu xong thi "Hang NEW" moi hien trong o chon o buoc 2.)
+
+B2. NHAP GIA CHO LOAI MOI
+    Mo dong may, vi du iPhone 16 Pro Max -> "Dung luong va gia"
+    -> mo dong 256GB -> muc "Gia cac loai hang khac" -> bam Add
+      - Loai hang : chon "Hang NEW"
+      - Gia       : 27.990.000d
+    May / dung luong nao khong nhap thi website hien dau  —
+    Sua xong bam "Publish".
+
+DOI TEN
+    Sua o "Ten loai hang" roi Publish. Gia da nhap van giu nguyen
+    vi gia gan voi MA, khong gan voi ten.
+    KHONG doi "Ma loai hang" sau khi da nhap gia (doi ma = mat lien ket gia).
+
+SAP XEP COT
+    Keo tha cac loai hang trong muc "Loai hang (cac cot gia)" roi Publish.
+    Thu tu tren website giong thu tu trong danh sach.
+
+LUU Y
+    - 3 ma co san 95 / 99 / like_new van nhap gia o 3 o
+      "Gia hang 95%", "Gia hang 99%", "Gia Like New" nhu truoc.
+    - Ten bi thua khoang trang o dau/cuoi se tu duoc cat bo.
+    - Hai loai hang trung ten (ke ca khac chu hoa/thuong, vi du
+      "Hang NEW" va "hang new") thi website chi giu loai dung truoc
+      va ghi canh bao trong log build. Hay dat ten khac nhau.
+    - Xoa mot loai hang khoi danh sach = an cot do tren website
+      (gia da nhap van con trong du lieu, them lai dung ma la hien lai).
