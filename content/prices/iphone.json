@@ -20,6 +20,34 @@
   ],
   "models": [
     {
+      "port": "USB-C USB 3 (10Gb/s) • MagSafe/Qi2 25W • 5G (modem Apple C2) • Wi-Fi 7 • Camera Control",
+      "display": "6.9 inch Super Retina XDR OLED ProMotion 120Hz, Always-On, 2868 × 1320, tối đa 3000 nit",
+      "body": "Nhôm nguyên khối, Ceramic Shield 2 trước và Ceramic Shield sau",
+      "camera": "48MP Pro Fusion: Main 48MP khẩu độ thay đổi f/1.48 - f/4.0 + Ultra Wide 48MP + Tele 48MP 4x (100mm); hỗ trợ 2x và 8x optical-quality, zoom số 40x; quay 4K120 Dolby Vision; camera trước 18MP Center Stage",
+      "search": "iphone 18 pro max",
+      "name": "iPhone 18 Pro Max",
+      "slug": "iphone-18-pro-max",
+      "chip": "A20 Pro (CPU 6 nhân, GPU 7 nhân có Neural Accelerators)",
+      "visible": true,
+      "highlight": "Chip A20 Pro, camera chính khẩu độ thay đổi, 3 camera 48MP, zoom optical-quality tới 8x, pin xem video tới 45 giờ",
+      "protection": "IP68 (sâu 6m trong 30 phút)",
+      "in_stock": true,
+      "year": "2026"
+    },
+    {
+      "port": "USB‑C USB 3 (10Gb/s) • MagSafe/Qi2 25W • 5G (modem Apple C2) • Wi‑Fi 7 • Camera Control",
+      "display": ".3 inch Super Retina XDR OLED ProMotion 120Hz, Always-On, 2622 × 1206, tối đa 3000 nit",
+      "body": "Nhôm nguyên khối, Ceramic Shield 2 trước và Ceramic Shield sau",
+      "camera": "48MP Pro Fusion: Main 48MP khẩu độ thay đổi f/1.48 - f/4.0 + Ultra Wide 48MP + Tele 48MP 4x (100mm); hỗ trợ 2x và 8x optical-quality, zoom số 40x; quay 4K120 Dolby Vision; camera trước 18MP Center Stage",
+      "search": "aiphone 18 pro",
+      "name": "iPhone 18 Pro",
+      "slug": "aiphone-18-pro",
+      "visible": true,
+      "highlight": "Chip A20 Pro, camera chính khẩu độ thay đổi, 3 camera 48MP, zoom optical‑quality tới 8x, pin xem video tới 36 giờ",
+      "in_stock": true,
+      "year": "a2026"
+    },
+    {
       "port": "Lightning • sạc không dây Qi",
       "display": "5.8 inch Super Retina HD OLED, 2436 × 1125, True Tone",
       "body": "Khung thép không gỉ, mặt lưng kính",
