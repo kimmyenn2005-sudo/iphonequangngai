@@ -267,21 +267,21 @@
       "rows": [
         {
           "storage": "64GB",
-          "price_95": "2990000",
-          "price_99": "5490000",
-          "price_like_new": "6990000"
+          "price_95": "2.990.000đ",
+          "price_99": "5.490.000đ",
+          "price_like_new": "6.990.000đ"
         },
         {
           "storage": "128GB",
-          "price_95": "3990000",
-          "price_99": "6490000",
-          "price_like_new": "7990000"
+          "price_95": "3.990.000đ",
+          "price_99": "6.490.000đ",
+          "price_like_new": "7.990.000đ"
         },
         {
           "storage": "256GB",
-          "price_95": "4990000",
-          "price_99": "7490000",
-          "price_like_new": "8900000"
+          "price_95": "4.990.000đ",
+          "price_99": "7.490.000đ",
+          "price_like_new": "8.990.000đ"
         }
       ],
       "protection": "IP68 (tối đa 2 m / 30 phút)",
