@@ -1994,11 +1994,11 @@
         {
           "storage": "256GB",
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-",
+          "price_99": "34.500.000đ",
+          "price_like_new": "36.500.000đ",
           "extra_prices": [
             {
-              "price": "-",
+              "price": "38.690.000đ",
               "type": "new"
             }
           ]
@@ -2006,36 +2006,36 @@
         {
           "storage": "512GB",
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-",
+          "price_99": "41.190.000đ",
+          "price_like_new": "43.190.000đ",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "45.190.000đ"
             }
           ]
         },
         {
           "storage": "1TB",
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-",
+          "price_99": "51.190.000đ",
+          "price_like_new": "53.190.000đ",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "55.190.000đ"
             }
           ]
         },
         {
           "storage": "2TB",
           "price_95": "-",
-          "price_like_new": "-",
-          "price_99": "-",
+          "price_like_new": "72.690.000đ",
+          "price_99": "70.690.000đ",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "74.690.000đ"
             }
           ]
         }
@@ -2080,46 +2080,46 @@
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "41.690.000đ"
             }
           ],
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-"
+          "price_99": "37.900.000đ",
+          "price_like_new": "39.990.000đ"
         },
         {
           "storage": "512GB",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "48.190.000đ"
             }
           ],
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-"
+          "price_99": "44.190.000đ",
+          "price_like_new": "46.190.000đ"
         },
         {
           "storage": "1TB",
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-",
+          "price_99": "54.190.000đ",
+          "price_like_new": "56.190.000đ",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "58.190.000đ"
             }
           ]
         },
         {
           "storage": "2TB",
           "price_95": "-",
-          "price_99": "-",
-          "price_like_new": "-",
+          "price_99": "73.690.000đ",
+          "price_like_new": "75.690.000đ",
           "extra_prices": [
             {
               "type": "new",
-              "price": "-"
+              "price": "77.690.000đ"
             }
           ]
         }
