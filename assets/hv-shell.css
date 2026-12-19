@@ -51,18 +51,19 @@ html{scroll-padding-top:0!important}
 .site-footer .foot-bottom{display:flex!important;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:20px}
 @media(max-width:700px){.site-footer .foot-grid{grid-template-columns:1fr!important}}
 
-/* hv-light-header: thanh menu vang nhat */
-.site-header{background:#FFF3C4!important;border-bottom:1px solid #E3C66F!important;box-shadow:0 2px 12px rgba(120,90,20,.10)!important}
-.site-header .desktop-nav a{color:#2A2210!important}
-.site-header .desktop-nav a:hover{color:#7A5A12!important;background:rgba(184,148,75,.18)!important}
-.site-header .desktop-nav a.active{background:#1A1A1A!important;color:#FFE79A!important}
-.site-header .header-actions a.zalo{background:#fff!important;color:#1A1A1A!important;border-color:#C9A54A!important}
+/* hv-light-header: thanh menu vang dam, co dinh */
+.site-header{position:sticky!important;top:0!important;z-index:9999!important;background:#C99D1F!important;border-bottom:1px solid #A47F10!important;box-shadow:0 2px 14px rgba(60,40,0,.25)!important}
+.site-header .desktop-nav a{color:#1A1405!important}
+.site-header .desktop-nav a:hover{color:#000!important;background:rgba(255,255,255,.22)!important}
+.site-header .desktop-nav a.active{background:#1A1A1A!important;color:#FFD866!important}
+.site-header .header-actions a.zalo{background:#fff!important;color:#1A1A1A!important;border-color:#fff!important}
+.site-header .header-actions a.call{background:#1A1A1A!important;color:#FFD866!important;border-color:#1A1A1A!important}
 .site-header .header-actions a.fb{background:transparent!important;color:#1A1A1A!important;border-color:#1A1A1A!important}
-.site-header .menu-btn{background:#1A1A1A!important;color:#FFE79A!important}
-.site-header .logo-link{border-color:#E3C66F!important}
-.mobile-menu{background:#FFF8DC!important;border-top:1px solid #E3C66F!important}
-.mobile-menu a{color:#2A2210!important}
-.mobile-menu .navs a.active{background:#1A1A1A!important;color:#FFE79A!important}
+.site-header .menu-btn{background:#1A1A1A!important;color:#FFD866!important}
+.mobile-menu{background:#D9B13A!important;border-top:1px solid #A47F10!important}
+.mobile-menu a{color:#1A1405!important}
+.mobile-menu .navs a.active{background:#1A1A1A!important;color:#FFD866!important}
+.mobile-menu .acts a.call{background:#1A1A1A!important;color:#FFD866!important}
 .mobile-menu .acts a.fb{color:#1A1A1A!important;border-color:#1A1A1A!important}
 .site-header .logo-link{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;overflow:visible!important}
 .site-header .logo-link img{content:url("/assets/hv-logo-trong.webp");background:transparent!important;border-radius:0!important}
