@@ -64,3 +64,5 @@ html{scroll-padding-top:0!important}
 .mobile-menu a{color:#2A2210!important}
 .mobile-menu .navs a.active{background:#1A1A1A!important;color:#FFE79A!important}
 .mobile-menu .acts a.fb{color:#1A1A1A!important;border-color:#1A1A1A!important}
+.site-header .logo-link{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;overflow:visible!important}
+.site-header .logo-link img{content:url("/assets/hv-logo-trong.webp");background:transparent!important;border-radius:0!important}
