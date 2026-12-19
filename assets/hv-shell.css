@@ -52,7 +52,7 @@ html{scroll-padding-top:0!important}
 @media(max-width:700px){.site-footer .foot-grid{grid-template-columns:1fr!important}}
 
 /* hv-light-header: thanh menu vang dam, co dinh */
-.site-header{position:sticky!important;top:0!important;z-index:9999!important;background:#C99D1F!important;border-bottom:1px solid #A47F10!important;box-shadow:0 2px 14px rgba(60,40,0,.25)!important}
+.site-header{position:sticky!important;top:0!important;z-index:9999!important;background:#E8C752!important;border-bottom:1px solid #C9A53A!important;box-shadow:0 2px 14px rgba(60,40,0,.25)!important}
 .site-header .desktop-nav a{color:#1A1405!important}
 .site-header .desktop-nav a:hover{color:#000!important;background:rgba(255,255,255,.22)!important}
 .site-header .desktop-nav a.active{background:#1A1A1A!important;color:#FFD866!important}
@@ -60,7 +60,7 @@ html{scroll-padding-top:0!important}
 .site-header .header-actions a.call{background:#1A1A1A!important;color:#FFD866!important;border-color:#1A1A1A!important}
 .site-header .header-actions a.fb{background:transparent!important;color:#1A1A1A!important;border-color:#1A1A1A!important}
 .site-header .menu-btn{background:#1A1A1A!important;color:#FFD866!important}
-.mobile-menu{background:#D9B13A!important;border-top:1px solid #A47F10!important}
+.mobile-menu{background:#F0D477!important;border-top:1px solid #C9A53A!important}
 .mobile-menu a{color:#1A1405!important}
 .mobile-menu .navs a.active{background:#1A1A1A!important;color:#FFD866!important}
 .mobile-menu .acts a.call{background:#1A1A1A!important;color:#FFD866!important}
